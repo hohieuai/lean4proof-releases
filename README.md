@@ -1,6 +1,6 @@
 # Lean4Proof releases
 
-Installers for [Lean4Proof](https://lean4proof.vercel.app), an AI agent for theorem proving in Lean 4. The app is in beta. The full install guide is at [lean4proof.vercel.app/beta](https://lean4proof.vercel.app/beta).
+Installers for [Lean4Proof](https://www.lean4proof.app), an AI agent for theorem proving in Lean 4. The app is in beta. The full install guide is at [www.lean4proof.app/beta](https://www.lean4proof.app/beta).
 
 ## Download
 
